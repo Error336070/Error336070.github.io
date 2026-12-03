@@ -17,16 +17,16 @@ const updated = new Date(SITE.policyUpdated);
     </header>
 
     <ol class="glance" aria-label="The default timeline">
-      <li><span class="glance-day">Day 0</span><span class="glance-what">Private report to the vendor</span></li>
+      <li><span class="glance-day">Day 0</span><span class="glance-what">First private contact with the vendor</span></li>
       <li><span class="glance-day">Day {ack}</span><span class="glance-what">Acknowledgment requested</span></li>
       <li><span class="glance-day">Day {days}</span><span class="glance-what">Default embargo ends (extendable)</span></li>
     </ol>
 
     <h2>Process</h2>
     <ol>
-      <li><strong>Private report.</strong> I contact the vendor through their security contact (or a general contact if none exists) with a clear description of the issue and its impact.</li>
-      <li><strong>Acknowledgment.</strong> I ask for an acknowledgment within {ack} days of the initial report. If I don't hear back by then, I try other contacts and may ask a coordinator for help (see below).</li>
-      <li><strong>Fix window.</strong> The default embargo is <strong>{days} days</strong> from the initial report. If the vendor is actively working on a fix and keeps me updated, I'm happy to extend it. If I see evidence that the issue is being actively exploited, I may shorten the window so users can protect themselves sooner, and I'll coordinate the new date with the vendor where possible.</li>
+      <li><strong>Private report.</strong> I contact the vendor through their security contact (or a general contact if none exists). If there is no secure channel yet, my first message asks for one and carries no technical detail; the full report, with a clear description of the issue and its impact, follows over that channel.</li>
+      <li><strong>Acknowledgment.</strong> I ask for an acknowledgment within {ack} days of my first contact. If I don't hear back by then, I try other contacts and may ask a coordinator for help (see below).</li>
+      <li><strong>Fix window.</strong> The default embargo is <strong>{days} days</strong> from my first contact with the vendor. If the vendor is actively working on a fix and keeps me updated, I'm happy to extend it. If I see evidence that the issue is being actively exploited, I may shorten the window so users can protect themselves sooner, and I'll coordinate the new date with the vendor where possible.</li>
       <li><strong>Publication.</strong> After a fix ships or the window closes, I may publish an advisory. I try to tell the vendor the planned publication date in advance. For unfixed issues, I weigh user and ecosystem risk and limit public details to high-level risk and mitigation guidance. Public advisories describe the issue and its impact at a level that helps defenders, and omit weaponizable proof-of-concept code, circumvention tools and proprietary vendor material.</li>
     </ol>
     <p>Some security vulnerabilities in third-party products come to light incidentally during authorized client engagements. I report those only with the client's written approval, sharing technical details of the vulnerability without client-identifying information, client artifacts or engagement context. I won't identify a client, even on request.</p>
